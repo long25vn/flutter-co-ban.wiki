@@ -6,8 +6,29 @@
 #### [Cấu trúc chương trình](Cấu-trúc-chương-trình)	
 #### [Widgets](Widgets)	
 * [Container](Container)
-* ##### [Text](Text)	
-	
+* [Text](Text)	
+* [Icon](Icon)
+* [Row & Column](Row-Column)	
+* [Center](Center)
+* [Stack](Stack)
+* [Align](Align)
+* [Padding](Padding)
+* [Expanded](Expanded)
+* [Column](Column)
+* [ConstrainedBox](ConstrainedBox)
+* [Wrap](Wrap)
+
+***
+
+* [Column](Column)
+* [Column](Column)
+* [Column](Column)
+* [Column](Column)
+* [Column](Column)
+* [Column](Column)
+* [Column](Column)
+* [Column](Column)
+		
 
 # Running a test	
  [Local test](Local-test)	
