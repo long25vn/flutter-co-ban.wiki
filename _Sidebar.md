@@ -17,7 +17,7 @@
 * [Container](Container)
 * [Scaffold](Scaffold)	
 * [AppBar](AppBar)
-* [BottomNavigationBar]BottomNavigationBar)	
+* [BottomNavigationBar](BottomNavigationBar)	
 * [FloatingActionButton](FloatingActionButton)
 * [GridView](GridView)
 * [ListView](ListView)
