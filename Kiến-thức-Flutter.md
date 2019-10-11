@@ -1,3 +1,3 @@
 Welcome to the flutter-tutorial wiki!
 
-![](https://i.imgur.com/dcbHqgu.png|width=48)
+![](https://prnt.sc/pi05k4)
