@@ -55,10 +55,14 @@
 * [Create & Manage Package](Package)
 * [Library & version](Library-version)
 
+## Utilities
+* [Map & Location](Map-Location)
+* [Run background](Run-background)
+
 	
 ***
 
-## [Option widgets](Option-Widgets)	
+## Option widgets
 * [Center](Center)
 * [Align](Align)
 * [Padding](Padding)
