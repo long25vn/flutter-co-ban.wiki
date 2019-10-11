@@ -1,12 +1,10 @@
 # Để bắt đầu
 ### [Cài đặt môi trường](Cài-đặt-môi-trường)	 
 
- [Ngôn ngữ Dart](Ngôn-ngữ-Dart)	
+### [Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
 
- [Features](Features)	
-
-# Test Design	
- [Interfaces](Interfaces)	
+# UI
+ [Cấu trúc chương trình](Cấu-trúc-chương-trình)	
 
  [XML specification](XML-specification)	
 
