@@ -3,7 +3,6 @@
 #### [Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
 
 ##  UI
-#### [Cấu trúc chương trình](Cấu-trúc-chương-trình)
 #### [Widgets](Widgets)	
 #### Standart-widgets
 * [Container](Container)
