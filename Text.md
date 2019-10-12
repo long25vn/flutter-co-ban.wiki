@@ -1,3 +1,25 @@
+
+[![](https://i.imgur.com/xSk6FUT.png)](https://flutter.dev/docs/development/ui/widgets/text)
+
+#### Các Thuộc tính của Text:
+ 
+```dart
+ Text(this.data, {
+    Key key,
+    this.style,
+    this.textAlign,
+    this.textDirection,
+    this.locale,
+    this.softWrap,
+    this.overflow,
+    this.textScaleFactor,
+    this.maxLines,
+    this.semanticsLabel,
+  })
+```
+
+#### Ví dụ
+
 <table>
 <tr>
 <td >
@@ -257,3 +279,6 @@ Text(
 </tr>
 
 </table>
+
+
+[![](https://i.imgur.com/WNYacUo.png)](https://youtu.be/rykDVh-QFfw)
