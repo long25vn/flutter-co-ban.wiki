@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="50%">
+<td >
 
 ```dart
 
@@ -106,9 +106,124 @@ Text(
 ```
 
 </td>
-<td width="50%">
+<td>
 <p align="center">
   <img width="240" src="https://i.imgur.com/4oyXq5e.png">
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
+
+```dart
+
+ Text(
+  "TextStyle with decoration underline",
+  style: TextStyle(
+      fontSize: 20,
+      background: Paint()..color = Colors.green,
+      decoration: TextDecoration.underline,
+      decorationColor: Colors.red,
+      decorationStyle: TextDecorationStyle.wavy),
+),
+Text(
+  "TextStyle with decoration lineThrough",
+  style: TextStyle(
+      fontSize: 20,
+      background: Paint()..color = Colors.blueAccent,
+      decoration: TextDecoration.lineThrough,
+      decorationColor: Colors.black,
+      decorationStyle: TextDecorationStyle.double),
+),
+Text(
+  "Flutter open: TextStyle with fontFamily",
+  style: TextStyle(
+      fontFamily: "manigu", 
+      fontSize: 40, color: 
+      Colors.red),
+),
+Container(
+  constraints: BoxConstraints.expand(height: 40),
+  color: Colors.blue,
+  child: Text(
+    "TextAlign end",
+    style: TextStyle(
+      background: Paint()..color = Colors.red),
+    textAlign: TextAlign.end,
+  ),
+),
+Container(
+  color: Colors.yellow,
+  constraints: BoxConstraints.expand(
+    height: 40, 
+    width: 160),
+  child: Text(
+    "textDirection draw from right to left",
+    textDirection: TextDirection.rtl,
+  ),
+),
+Container(
+  color: Colors.red,
+  constraints: BoxConstraints.expand(
+    height: 40, 
+    width: 160),
+  child: Text(
+    "softWrap true Text Text Text Text", 
+    softWrap: true),
+),
+Container(
+  color: Colors.blue,
+  constraints: BoxConstraints.expand(
+    height: 40, width: 160),
+  child:
+      Text(
+        "softWrap false Text Text Text Text", 
+        softWrap: false),
+),
+Container(
+  color: Colors.yellow,
+  constraints: BoxConstraints.expand(
+    height: 40, 
+    width: 240),
+  child: Text(
+    "overflow TextOverflow.ellipsis: Text Text Text",
+    softWrap: false,
+    overflow: TextOverflow.ellipsis,
+  ),
+),
+Container(
+  color: Colors.redAccent,
+  constraints: BoxConstraints.expand(
+    height: 40, 
+    width: 230),
+  child: Text(
+    "max lines = 1 content content content content content",
+    maxLines: 1,
+    overflow: TextOverflow.ellipsis,
+  ),
+),
+Text(
+  "textScaleFactor = 1 fontSize = 16 ",
+  style: TextStyle(
+    fontSize: 16, 
+    color: Colors.blue),
+  textScaleFactor: 1,
+),
+Text(
+  "textScaleFactor = 1.5 fontSize = 20 ",
+  style: TextStyle(
+    fontSize: 16, 
+  color: Colors.red),
+  textScaleFactor: 1.2,
+),
+
+```
+
+</td>
+<td>
+<p align="center">
+  <img width="240" src="https://i.imgur.com/Fd3sxQY.png">
 </p>
 </td>
 </tr>
