@@ -45,7 +45,8 @@ Text(
   style: TextStyle(
     fontSize: 16,
     color: Colors.black,
-    background: Paint()..color = Colors.green,
+    background: 
+    Paint()..color = Colors.green,
     letterSpacing: 4,
   ),
 ),
@@ -57,7 +58,8 @@ Text(
   style: TextStyle(
     fontSize: 16,
     color: Colors.black,
-    background: Paint()..color = Colors.green,
+    background: 
+    Paint()..color = Colors.green,
     letterSpacing: 10,
   ),
 ),
@@ -66,7 +68,8 @@ Text(
   style: TextStyle(
       fontSize: 16,
       color: Colors.black,
-      background: Paint()..color = Colors.red,
+      background: 
+      Paint()..color = Colors.red,
       wordSpacing: 1),
 ),
 Text(
@@ -74,7 +77,8 @@ Text(
   style: TextStyle(
       fontSize: 16,
       color: Colors.black,
-      background: Paint()..color = Colors.red,
+      background: 
+      Paint()..color = Colors.red,
       wordSpacing: 20),
 ),
 SizedBox(height: 10),
@@ -132,7 +136,8 @@ Text(
   "TextStyle with decoration lineThrough",
   style: TextStyle(
       fontSize: 20,
-      background: Paint()..color = Colors.blueAccent,
+      background: 
+      Paint()..color = Colors.blueAccent,
       decoration: TextDecoration.lineThrough,
       decorationColor: Colors.black,
       decorationStyle: TextDecorationStyle.double),
@@ -145,7 +150,8 @@ Text(
       Colors.red),
 ),
 Container(
-  constraints: BoxConstraints.expand(height: 40),
+  constraints: 
+  BoxConstraints.expand(height: 40),
   color: Colors.blue,
   child: Text(
     "TextAlign end",
@@ -199,7 +205,8 @@ Container(
     height: 40, 
     width: 230),
   child: Text(
-    "max lines = 1 content content content content content",
+    "max lines = 1 content content 
+    content content content",
     maxLines: 1,
     overflow: TextOverflow.ellipsis,
   ),
