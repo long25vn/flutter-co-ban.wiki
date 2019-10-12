@@ -155,7 +155,8 @@ Padding
 
 Container(
     color: Colors.blue,
-    padding: EdgeInsets.only(left: 10.0, right: 50.0, top: 10, bottom: 30),
+    padding: EdgeInsets.only(left: 10.0, right: 50.0, 
+    top: 10, bottom: 30),
     child: Container(
         color: Colors.red,
         child: Text("this.padding"),
@@ -179,7 +180,8 @@ Container(
 
 Container(
     color: Colors.blue,
-    padding: EdgeInsetsDirectional.only(start: 100.0, top: 100),
+    padding: EdgeInsetsDirectional.only(start: 100.0, 
+    top: 100),
     child: Container(
         color: Colors.red,
         width: 100,
