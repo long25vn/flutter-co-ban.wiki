@@ -123,31 +123,31 @@ Text(
 
 ```dart
 
- Text(
+Text(
   "TextStyle with decoration underline",
   style: TextStyle(
-      fontSize: 20,
-      background: Paint()..color = Colors.green,
-      decoration: TextDecoration.underline,
-      decorationColor: Colors.red,
-      decorationStyle: TextDecorationStyle.wavy),
+    fontSize: 20,
+    background: Paint()..color = Colors.green,
+    decoration: TextDecoration.underline,
+    decorationColor: Colors.red,
+    decorationStyle: TextDecorationStyle.wavy),
 ),
 Text(
   "TextStyle with decoration lineThrough",
   style: TextStyle(
-      fontSize: 20,
-      background: 
-      Paint()..color = Colors.blueAccent,
-      decoration: TextDecoration.lineThrough,
-      decorationColor: Colors.black,
-      decorationStyle: TextDecorationStyle.double),
+    fontSize: 20,
+    background: 
+    Paint()..color = Colors.blueAccent,
+    decoration: TextDecoration.lineThrough,
+    decorationColor: Colors.black,
+    decorationStyle: TextDecorationStyle.double),
 ),
 Text(
   "Flutter open: TextStyle with fontFamily",
   style: TextStyle(
-      fontFamily: "manigu", 
-      fontSize: 40, color: 
-      Colors.red),
+    fontFamily: "manigu", 
+    fontSize: 40, color: 
+    Colors.red),
 ),
 Container(
   constraints: 
@@ -184,9 +184,9 @@ Container(
   constraints: BoxConstraints.expand(
     height: 40, width: 160),
   child:
-      Text(
-        "softWrap false Text Text Text Text", 
-        softWrap: false),
+    Text(
+    "softWrap false Text Text Text Text", 
+    softWrap: false),
 ),
 Container(
   color: Colors.yellow,
