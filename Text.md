@@ -113,7 +113,7 @@ Text(
 </td>
 <td>
 <p align="center">
-  <img width="400" src="https://i.imgur.com/4oyXq5e.png">
+  <img width="480" src="https://i.imgur.com/4oyXq5e.png">
 </p>
 </td>
 </tr>
@@ -231,7 +231,7 @@ Text(
 </td>
 <td>
 <p align="center">
-  <img width="240" src="https://i.imgur.com/Fd3sxQY.png">
+  <img width="480" src="https://i.imgur.com/Fd3sxQY.png">
 </p>
 </td>
 </tr>
