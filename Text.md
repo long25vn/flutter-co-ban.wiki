@@ -109,7 +109,7 @@ Text(
 </td>
 <td width="50%">
 <p align="center">
-  <img width="240" src="https://i.imgur.com/4oyXq5e.png">
+  <img width="400" src="https://i.imgur.com/4oyXq5e.png">
 </p>
 </td>
 </tr>
