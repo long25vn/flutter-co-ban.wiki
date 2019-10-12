@@ -91,7 +91,8 @@ Text(
 ),
 Text(
   "TextStyle with Shadow",
-  style: TextStyle(fontSize: 30, color: Colors.red, shadows: [
+  style: TextStyle(fontSize: 30, color: 
+  Colors.red, shadows: [
     Shadow(
         color: Colors.black, 
         offset: Offset(1, 4), 
@@ -108,7 +109,7 @@ Text(
 </td>
 <td>
 <p align="center">
-  <img width="240" src="https://i.imgur.com/4oyXq5e.png">
+  <img width="400" src="https://i.imgur.com/4oyXq5e.png">
 </p>
 </td>
 </tr>
