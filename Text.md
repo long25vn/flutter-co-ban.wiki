@@ -277,6 +277,7 @@ Text(
 
 </table>
 
-https://i.imgur.com/cl1sQ6O.png
+
+[![](https://i.imgur.com/cl1sQ6O.png)](https://flutter.dev/docs/development/ui/widgets/text)
 
 [![](https://i.imgur.com/WNYacUo.png)](https://youtu.be/rykDVh-QFfw)
