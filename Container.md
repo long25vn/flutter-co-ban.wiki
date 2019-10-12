@@ -1,11 +1,12 @@
 [![](https://i.imgur.com/36M9hvk.png)](https://www.youtube.com/watch?v=c1xLMaTUWCY)
 
 
-Thuộc tính 
+#### Các Thuộc tính của Container:
+ 
 ```dart
 Container({
     Key key,
-    this.alignment,
+    this.alignment, 
     this.padding,
     Color color,
     Decoration decoration,
