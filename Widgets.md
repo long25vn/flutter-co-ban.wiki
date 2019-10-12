@@ -4,6 +4,12 @@
 > Mọi thứ trong ứng dụng Flutter đều là `Widget`, tất cả những thứ có thể thấy hoặc có thể tương tác - đều được gọi là `Widget`.
 Từ những `widget` đơn giản như `Text`, `Button`, hay đến những `widget` chứa toàn bộ chương trình như `MaterialApp()`, `Screen Layouts`.
 
+
+Về cơ bản Widget có 4 loại:
+* Visual (animations, hero)
+* Structural (scaffold, container)
+* Platform (cupertino)
+* Interactive (text-form-field, flat-button)
 -----
 
 
