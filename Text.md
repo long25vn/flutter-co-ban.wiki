@@ -40,16 +40,21 @@ Text(
         ..strokeWidth = 1
         ..style = PaintingStyle.stroke),
 ),
-Text(
-  "TextStyle with letterSpacing 4",
-  style: TextStyle(
-    fontSize: 16,
-    color: Colors.black,
-    background: 
-    Paint()..color = Colors.green,
-    letterSpacing: 4,
-  ),
-),
+
+```
+
+</td>
+<td>
+<p align="center">
+  <img width="480" src="https://i.imgur.com/QhnKLFU.png">
+</p>
+</td>
+</tr>
+
+<tr>
+<td >
+
+```dart
 Text(
   "TextStyle with letterSpacing 20",
   style: TextStyle(
@@ -59,15 +64,6 @@ Text(
     Paint()..color = Colors.green,
     letterSpacing: 10,
   ),
-),
-Text(
-  "TextStyle with wordSpacing 1",
-  style: TextStyle(
-      fontSize: 16,
-      color: Colors.black,
-      background: 
-      Paint()..color = Colors.red,
-      wordSpacing: 1),
 ),
 Text(
   "TextStyle with wordSpacing 20",
@@ -109,10 +105,11 @@ Text(
 </td>
 <td>
 <p align="center">
-  <img width="480" src="https://i.imgur.com/4oyXq5e.png">
+  <img width="480" src="https://i.imgur.com/GajUIAx.png">
 </p>
 </td>
 </tr>
+
 
 <tr>
 <td>
@@ -166,6 +163,24 @@ Container(
     textDirection: TextDirection.rtl,
   ),
 ),
+
+
+```
+
+</td>
+<td>
+<p align="center">
+  <img width="480" src="https://i.imgur.com/Baj1LmV.png">
+</p>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+```dart
+
 Container(
   color: Colors.red,
   constraints: BoxConstraints.expand(
@@ -230,7 +245,7 @@ Text(
 </td>
 <td>
 <p align="center">
-  <img width="480" src="https://i.imgur.com/Fd3sxQY.png">
+  <img width="480" src="https://i.imgur.com/nIihI3Y.png">
 </p>
 </td>
 </tr>
