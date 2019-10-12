@@ -1,8 +1,5 @@
 [![](https://i.imgur.com/jJCJJ5y.png)](https://www.youtube.com/watch?v=c1xLMaTUWCY)
 
-<p align="center">
-  <img width="120" src="https://i.imgur.com/stcr1Ot.png">
-</p>
 
 <table>
 <tr>
@@ -15,7 +12,7 @@ Container(
 ),
 </pre>
 </td>
-<td>
+<td width="50%">
 <p align="center">
   <img width="120" src="https://i.imgur.com/stcr1Ot.png">
 </p>
