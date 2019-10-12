@@ -1,16 +1,37 @@
 [![](https://i.imgur.com/jJCJJ5y.png)](https://www.youtube.com/watch?v=c1xLMaTUWCY)
 
 
+Thuộc tính 
+```dart
+Container({
+    Key key,
+    this.alignment,
+    this.padding,
+    Color color,
+    Decoration decoration,
+    this.foregroundDecoration,
+    double width,
+    double height,
+    BoxConstraints constraints,
+    this.margin,
+    this.transform,
+    this.child,
+  })
+```
+
+
 <table>
 <tr>
 <td width="50%">
-<pre>
+
+```dart
+
 Container(
     color: Colors.blue,
     width: 200.0,
     height: 100.0,
 ),
-</pre>
+```
 </td>
 <td width="50%">
 <p align="center">
@@ -21,14 +42,18 @@ Container(
 
 <tr>
 <td width="50%">
-<pre>
+
+```dart
+
 Container(
     child: Text("This is text"),
     color: Colors.blue,
     width: 240.0,
     height: 120.0,
 ),
-</pre>
+
+```
+
 </td>
 <td width="50%">
 <p align="center">
