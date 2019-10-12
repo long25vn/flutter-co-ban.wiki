@@ -61,4 +61,141 @@ Container(
 </p>
 </td>
 </tr>
+
+<th>
+Align
+</th>
+
+<tr>
+<td width="50%">
+
+```dart
+
+Container(
+    child: Align(
+    alignment: Alignment.topRight,
+    child: Text("This is a text"),
+    ),
+    color: Colors.blue,
+    width: 240.0,
+    height: 120.0,
+),
+
+```
+
+</td>
+<td width="50%">
+<p align="center">
+  <img width="240" src="https://i.imgur.com/FKI32ef.png">
+</p>
+</td>
+</tr>
+
+
+<tr>
+<td width="50%">
+
+```dart
+
+Container(
+    child: Align(
+    alignment: Alignment(0, 0),
+    child: Text("This is a text"),
+    ),
+    color: Colors.blue,
+    width: 240.0,
+    height: 120.0,
+),
+
+```
+
+</td>
+<td width="50%">
+<p align="center">
+  <img width="240" src="https://i.imgur.com/vJp8INR.png">
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+```dart
+
+Container(
+    child: Align(
+    alignment: Alignment(0.3, 0.6),
+    child: Text("This is a text"),
+    ),
+    color: Colors.blue,
+    width: 240.0,
+    height: 120.0,
+),
+
+```
+
+</td>
+<td width="50%">
+<p align="center">
+  <img width="240" src="https://i.imgur.com/B5sCPua.png">
+</p>
+</td>
+</tr>
+
+
+<th>
+Padding
+</th>
+
+
+<tr>
+<td width="50%">
+
+```dart
+
+Container(
+    color: Colors.blue,
+    padding: EdgeInsets.only(left: 10.0, right: 50.0, top: 10, bottom: 30),
+    child: Container(
+        color: Colors.red,
+        child: Text("this.padding"),
+    ),
+),
+
+```
+
+</td>
+<td width="50%">
+<p align="center">
+  <img width="240" src="https://i.imgur.com/d16NDVs.png">
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+```dart
+
+Container(
+    color: Colors.blue,
+    padding: EdgeInsetsDirectional.only(start: 100.0, top: 100),
+    child: Container(
+        color: Colors.red,
+        width: 100,
+        height: 100,
+    ),
+),
+
+```
+
+</td>
+<td width="50%">
+<p align="center">
+  <img width="240" src="https://i.imgur.com/A2XIRT3.png">
+</p>
+</td>
+
+</tr>
+
 </table>
