@@ -1,6 +1,3 @@
-
-[![](https://i.imgur.com/xSk6FUT.png)](https://flutter.dev/docs/development/ui/widgets/text)
-
 #### Các Thuộc tính của Text:
  
 ```dart
