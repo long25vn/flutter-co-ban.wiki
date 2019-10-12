@@ -5,7 +5,7 @@
 ##  UI
 #### [Cấu trúc chương trình](Cấu-trúc-chương-trình)
 #### [Widgets](Widgets)	
-#### [Standart widgets](Standart-widgets)
+#### Standart-widgets
 * [Container](Container)
 * [Text](Text)	
 * [Icon](Icon)
@@ -13,7 +13,7 @@
 * [Button](Button)
 * [Input Field](Input-Field)
 
-#### [Layout widgets](Layout-widgets)
+#### Layout-widgets
 * [Container](Container)
 * [Scaffold](Scaffold)	
 * [AppBar](AppBar)
