@@ -44,11 +44,14 @@ Restart Ứng dụng
 ```
 Ctrl-Shift-\
 ```
-![App Run](https://i.imgur.com/kKwxpg1.png)
-
+<p align="center">
+  <img width="320" src="https://i.imgur.com/kKwxpg1.png">
+</p>
 
 Hot reload
 ```
 Ctrl-\
 ```
-![App Run](https://i.imgur.com/3fQYLvV.png)
+<p align="center">
+  <img width="320" src="https://i.imgur.com/3fQYLvV.png">
+</p>
