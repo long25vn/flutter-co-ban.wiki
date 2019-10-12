@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img width="460" src="https://i.imgur.com/9kcGgHO.png" align="center">
+  <img width="320" src="https://i.imgur.com/9kcGgHO.png" align="center">
 </p>
 
 -----
@@ -44,11 +44,11 @@ Restart Ứng dụng
 ```
 Ctrl-Shift-\
 ```
-![App Run](./images/restart.png)
+![App Run](https://i.imgur.com/kKwxpg1.png)
 
 
 Hot reload
 ```
 Ctrl-\
 ```
-![App Run](./images/hot-reload.png)
+![App Run](https://i.imgur.com/3fQYLvV.png)
