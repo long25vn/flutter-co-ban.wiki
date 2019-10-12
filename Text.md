@@ -119,24 +119,28 @@ Text(
 Text(
   "TextStyle with decoration underline",
   style: TextStyle(
-    fontSize: 20,
-    background: Paint()..color = Colors.green,
-    decoration: TextDecoration.underline,
-    decorationColor: Colors.red,
-    decorationStyle: TextDecorationStyle.wavy),
+  fontSize: 20,
+  background: 
+  Paint()..color = Colors.green,
+  decoration: TextDecoration.underline,
+  decorationColor: Colors.red,
+  decorationStyle: 
+  TextDecorationStyle.wavy),
 ),
 Text(
   "TextStyle with decoration lineThrough",
   style: TextStyle(
-    fontSize: 20,
-    background: 
-    Paint()..color = Colors.blueAccent,
-    decoration: TextDecoration.lineThrough,
-    decorationColor: Colors.black,
-    decorationStyle: TextDecorationStyle.double),
+  fontSize: 20,
+  background: 
+  Paint()..color = Colors.blueAccent,
+  decoration: TextDecoration.lineThrough,
+  decorationColor: Colors.black,
+  decorationStyle: 
+  TextDecorationStyle.double),
 ),
 Text(
-  "Flutter open: TextStyle with fontFamily",
+  "Flutter open: 
+  TextStyle with fontFamily",
   style: TextStyle(
     fontFamily: "manigu", 
     fontSize: 40, color: 
@@ -147,10 +151,11 @@ Container(
   BoxConstraints.expand(height: 40),
   color: Colors.blue,
   child: Text(
-    "TextAlign end",
-    style: TextStyle(
-    background: Paint()..color = Colors.red),
-    textAlign: TextAlign.end,
+  "TextAlign end",
+  style: TextStyle(
+  background: 
+  Paint()..color = Colors.red),
+  textAlign: TextAlign.end,
   ),
 ),
 Container(
@@ -159,8 +164,9 @@ Container(
     height: 40, 
     width: 160),
   child: Text(
-    "textDirection draw from right to left",
-    textDirection: TextDirection.rtl,
+  "textDirection draw 
+  from right to left",
+  textDirection: TextDirection.rtl,
   ),
 ),
 
