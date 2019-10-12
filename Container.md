@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td>
+<td width="50%">
 <pre>
 Container(
     color: Colors.blue,
