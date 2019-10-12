@@ -50,9 +50,6 @@ Text(
     letterSpacing: 4,
   ),
 ),
-SizedBox(
-  height: 10,
-),
 Text(
   "TextStyle with letterSpacing 20",
   style: TextStyle(
@@ -81,7 +78,6 @@ Text(
       Paint()..color = Colors.red,
       wordSpacing: 20),
 ),
-SizedBox(height: 10),
 Text(
   "TextStyle with Shadow",
   style: TextStyle(
@@ -156,7 +152,7 @@ Container(
   child: Text(
     "TextAlign end",
     style: TextStyle(
-      background: Paint()..color = Colors.red),
+    background: Paint()..color = Colors.red),
     textAlign: TextAlign.end,
   ),
 ),
@@ -176,7 +172,8 @@ Container(
     height: 40, 
     width: 160),
   child: Text(
-    "softWrap true Text Text Text Text", 
+    "softWrap true Text 
+    Text Text Text", 
     softWrap: true),
 ),
 Container(
@@ -185,7 +182,8 @@ Container(
     height: 40, width: 160),
   child:
     Text(
-    "softWrap false Text Text Text Text", 
+    "softWrap false Text 
+    Text Text Text", 
     softWrap: false),
 ),
 Container(
@@ -194,7 +192,8 @@ Container(
     height: 40, 
     width: 240),
   child: Text(
-    "overflow TextOverflow.ellipsis: Text Text Text",
+    "overflow TextOverflow.ellipsis:
+    Text Text Text",
     softWrap: false,
     overflow: TextOverflow.ellipsis,
   ),
