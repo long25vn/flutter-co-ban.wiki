@@ -45,7 +45,7 @@ Restart Ứng dụng
 Ctrl-Shift-\
 ```
 <p align="center">
-  <img width="320" src="https://i.imgur.com/kKwxpg1.png">
+  <img width="400" src="https://i.imgur.com/kKwxpg1.png">
 </p>
 
 Hot reload
@@ -53,5 +53,5 @@ Hot reload
 Ctrl-\
 ```
 <p align="center">
-  <img width="320" src="https://i.imgur.com/3fQYLvV.png">
+  <img width="400" src="https://i.imgur.com/3fQYLvV.png">
 </p>
