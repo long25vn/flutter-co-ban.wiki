@@ -91,7 +91,8 @@ Text(
 ),
 Text(
   "TextStyle with Shadow",
-  style: TextStyle(fontSize: 30, color: Colors.red, shadows: [
+  style: TextStyle(fontSize: 30, color: 
+  Colors.red, shadows: [
     Shadow(
         color: Colors.black, 
         offset: Offset(1, 4), 
