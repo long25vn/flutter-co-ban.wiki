@@ -10,12 +10,13 @@
 
 - Lưu ý: Cài HAXM qua trang chủ intel, không cài thông qua Android Studio, sẽ gặp lỗi. Để cài được HAXM, cần tắt Hyper-V Windows10, đồng nghĩa với việc không sử dụng được `DOCKER`.
 
+<p align="center">
+  <img width="460" src="https://i.imgur.com/VbasTj3.png">
+</p>
 
-<img src="https://i.imgur.com/VbasTj3.png" width="480">
-<img src="https://i.imgur.com/VbasTj3.png" width="48">
-
-![Hyper-V-1](https://i.imgur.com/VbasTj3.png)
-![Hyper-V-2](https://i.imgur.com/9kcGgHO.png)
+<p align="center">
+  <img width="460" src="https://i.imgur.com/9kcGgHO.png" align="center">
+</p>
 
 -----
 5. Khởi chạy
@@ -37,7 +38,7 @@ Khởi chạy ứng dụng Flutter
 ```
 flutter run
 ```
-![App Run](./images/run.png)
+![App Run](https://i.imgur.com/TmE3nJF.png)
 
 Restart Ứng dụng
 ```
