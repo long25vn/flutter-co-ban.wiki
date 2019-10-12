@@ -253,7 +253,7 @@ Border-radius , Gradient , Circle
 </td>
 <td width="50%">
 <p align="center">
-  <img width="240" src="https://raw.githubusercontent.com/long25vn/flutter-tutorial/master/02_container/images/Screenshot_1569579876.png?token=AHRIZQFYFCAKEXH5ZJM5WSK5UGXQK">
+  <img width="240" src="https://i.imgur.com/kgwTsTU.png">
 </p>
 </td>
 </tr>
