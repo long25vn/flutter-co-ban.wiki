@@ -18,4 +18,22 @@ Container(
 </p>
 </td>
 </tr>
+
+<tr>
+<td width="50%">
+<pre>
+Container(
+    child: Text("This is text"),
+    color: Colors.blue,
+    width: 240.0,
+    height: 120.0,
+),
+</pre>
+</td>
+<td width="50%">
+<p align="center">
+  <img width="240" src="https://i.imgur.com/cA5n2Zt.png">
+</p>
+</td>
+</tr>
 </table>
