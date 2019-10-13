@@ -119,6 +119,42 @@ Column(
 
 ```dart
 Row(
+  mainAxisAlignment: MainAxisAlignment.start, // Tùy chọn thay đổi
+  children: <Widget>[
+    Text(
+      "Open",
+      style: TextStyle(color: Colors.black, fontSize: 24),
+    ),
+    Text(
+      "Open",
+      style: TextStyle(color: Colors.black, fontSize: 24),
+    ),
+    Text(
+      "Open",
+      style: TextStyle(color: Colors.black, fontSize: 24),
+    ),
+    Text(
+      "Open",
+      style: TextStyle(color: Colors.black, fontSize: 24),
+    ),
+  ],
+),
+
+
+```
+<p align="center">
+  <img width="340" src="https://i.imgur.com/IK3NyXO.png">
+</p>
+
+
+***
+### crossAxisAlignment
+
+![https://i.imgur.com/GjJBl1e.png](https://i.imgur.com/GjJBl1e.png)
+
+
+```dart
+Row(
 mainAxisAlignment: MainAxisAlignment.spaceEvenly, // Tùy chọn thay đổi
 crossAxisAlignment: CrossAxisAlignment.start, // Tùy chọn thay đổi
 textBaseline: TextBaseline.ideographic, // Tùy chọn thay đổi
@@ -144,16 +180,7 @@ textBaseline: TextBaseline.ideographic, // Tùy chọn thay đổi
 
 
 ```
-<p align="center">
-  <img width="440" src="https://i.imgur.com/IK3NyXO.png">
-</p>
-
-
-***
-### crossAxisAlignment
-
-![https://i.imgur.com/GjJBl1e.png](https://i.imgur.com/GjJBl1e.png)
 
 <p align="center">
-  <img width="440" src="https://i.imgur.com/nZOcWqB.png">
+  <img width="340" src="https://i.imgur.com/nZOcWqB.png">
 </p>
