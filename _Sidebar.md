@@ -15,10 +15,7 @@
 
 #### Layout-widgets
 * [Container](Container)
-* [Scaffold, BottomNavigationBar, FloatingActionButton, Drawer](Scaffold)	
-* [AppBar](AppBar)
-* [BottomNavigationBar](BottomNavigationBar)	
-* [FloatingActionButton](FloatingActionButton)
+* [Scaffold, AppBar, BottomNavigationBar, FloatingActionButton, Drawer](Scaffold)	
 * [GridView](GridView)
 * [ListView](ListView)
 * [Stack](Stack)
