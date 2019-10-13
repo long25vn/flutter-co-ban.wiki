@@ -1,5 +1,6 @@
 ## Để bắt đầu
-#### [Cài đặt môi trường](Cài-đặt-môi-trường)	 
+#### [Cài đặt](Cài-đặt)	 
+#### [Thiết lập môi trường](Cài-đặt-môi-trường)	 
 #### [Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
 
 ##  UI
