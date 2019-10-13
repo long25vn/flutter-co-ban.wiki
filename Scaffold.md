@@ -53,6 +53,8 @@ floatingActionButtonLocation:
   <img width="320" src="https://i.imgur.com/ACRNZeS.png">
 </p>
 
+<br>
+
 ``` dart
 floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
 vs
@@ -62,6 +64,8 @@ floatingActionButtonLocation: FloatingActionButtonLocation.endDocked,
 vs
 floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
 ```
+
+<br>
 
 <p align="center">
   <img width="800" src="https://i.imgur.com/t2lyU6I.png">
