@@ -9,7 +9,7 @@
 * [Container](Container)
 * [Text](Text)	
 * [Icon](Icon)
-* [Row & Column](Row-Column)
+* [Row & Column](Row-&-Column)
 * [Button](Button)
 * [Input Field](Input-Field)
 
