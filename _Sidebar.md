@@ -20,7 +20,7 @@
 * [GridView](GridView)
 * [Stack](Stack)
 
-## State
+## :soon: State
 * [WidgetTree](WidgetTree)
 * [BuildContext](BuildContext)	
 * [State](State)	
@@ -28,7 +28,7 @@
 * [StatefulWidget](StatefulWidget)
 * [So sánh & vận dụng](So-sánh)	
 
-## Animation
+## :soon: Animation
 * [AnimatedContainer](AnimatedContainer)
 * [Opacity](Opacity)
 * [FadeInImage](FadeInImage)
