@@ -5,7 +5,7 @@
 
 ## :heavy_check_mark: UI
 #### [Widgets](Widgets)	
-#### Standart-widgets
+#### :heavy_check_mark: Standart-widgets
 * [Container](Container)
 * [Text](Text)	
 * [Icon](Icon)
