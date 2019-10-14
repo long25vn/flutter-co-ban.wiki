@@ -64,8 +64,61 @@ GridView(
   <img width="320" src="https://i.imgur.com/k1QDMJw.png">
 </p>
 
+***
+
+```dart
+GridView.builder(
+  itemCount: 11,
+  gridDelegate:
+  new SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3),
+  itemBuilder: (BuildContext context, int index) {
+    return new GestureDetector(
+      child: new Card(
+        elevation: 5.0,
+        child: new Container(
+          alignment: Alignment.center,
+          child: new Text('Item $index'),
+        ),
+      ),
+      onTap: () {
+        showDialog(
+          barrierDismissible: false,
+          context: context,
+          child: new CupertinoAlertDialog(
+            title: new Column(
+              children: <Widget>[
+                new Text("GridView"),
+                new Icon(
+                  Icons.favorite,
+                  color: Colors.green,
+                ),
+              ],
+            ),
+            content: new Text("Selected Item $index"),
+            actions: <Widget>[
+              new FlatButton(
+                  onPressed: () {
+                    Navigator.of(context).pop();
+                  },
+                  child: new Text("OK"))
+            ],
+          ),
+        );
+      },
+    );
+  })
+```
+<p align="center">
+  <img width="320" src="https://i.imgur.com/Jtvl2Az.png">
+</p>
 
 
+*** 
 
+<p align="center">
+  <img width="320" src="https://raw.githubusercontent.com/letsar/flutter_staggered_grid_view/master/doc/images/example_01.PNG">
+</p>
+
+Tham khảo [https://pub.dev/packages/flutter_staggered_grid_view#-readme-tab-](https://pub.dev/packages/flutter_staggered_grid_view#-readme-tab-)
 
 
