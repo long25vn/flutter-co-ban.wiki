@@ -1,5 +1,14 @@
+[![](https://i.imgur.com/8aylzuw.png)](https://www.youtube.com/watch?v=liEGSeD3Zt8&list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG&index=51&t=0s)
 
-## Stack
+```dart
+Stack({
+  this.alignment = AlignmentDirectional.topStart,
+  this.textDirection,
+  this.fit = StackFit.loose,
+  this.overflow = Overflow.clip,
+  List<Widget> children = const <Widget>[],
+})
+```
 
 |AlignmentDirectional.centerStart|AlignmentDirectional.center|AlignmentDirectional.centerEnd|
 |--------------------------------|---------------------------|------------------------------|
