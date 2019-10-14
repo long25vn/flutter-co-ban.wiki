@@ -1,5 +1,6 @@
-[![](https://i.imgur.com/8aylzuw.png)](https://www.youtube.com/watch?v=liEGSeD3Zt8&list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG&index=51&t=0s)
+[![](https://i.imgur.com/waLqFrx.png)](https://www.youtube.com/watch?v=liEGSeD3Zt8&list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG&index=51&t=0s)
 
+#### Các Thuộc tính của Stack:
 ```dart
 Stack({
   this.alignment = AlignmentDirectional.topStart,
@@ -9,6 +10,39 @@ Stack({
   List<Widget> children = const <Widget>[],
 })
 ```
+***
+
+### Ví dụ
+
+```dart
+Stack(
+  children: <Widget>[
+    Container(
+      color:  Colors.red,
+    ),
+    Container(
+      margin: EdgeInsets.symmetric(vertical: 20, horizontal: 20),
+      color: Colors.lightBlue,
+    ),
+    Container(
+      margin: EdgeInsets.symmetric(vertical: 35, horizontal: 60),
+      color: Colors.yellow,
+    ),
+    Container(
+      margin: EdgeInsets.symmetric(vertical: 50, horizontal: 80),
+      color: Colors.green,
+    ),
+  ],
+),
+```
+
+
+<p align="center">
+  <img width="320" src="https://i.imgur.com/dh7eLHQ.png">
+</p>
+
+
+***
 
 |AlignmentDirectional.centerStart|AlignmentDirectional.center|AlignmentDirectional.centerEnd|
 |--------------------------------|---------------------------|------------------------------|
