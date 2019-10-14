@@ -3,7 +3,10 @@
 
 ### Simple
 
-<a href="https://imgur.com/90iV7zG"><img src="https://i.imgur.com/90iV7zG.jpg" title="source: imgur.com" /></a>
+<p align="center">
+  <img width="320" src="https://i.imgur.com/90iV7zG.jpg">
+  <img width="320" src="https://i.imgur.com/iMhZZJt.png">
+</p>
 
 ```dart
   @override
@@ -27,11 +30,24 @@
           )),
     );
   }
+
+---
+
+ListView.builder(
+  itemCount: 100,
+  itemExtent: 50.0,
+  itemBuilder: (BuildContext context, int index) {
+    return ListTile(title: Text("$index"));
+  }
+)
 ```
 
 ### Divider
 
-<a href="https://imgur.com/qikJgCv"><img src="https://i.imgur.com/qikJgCv.jpg" title="source: imgur.com" /></a>
+<p align="center">
+  <img width="320" src="https://i.imgur.com/qikJgCv.jpg">
+  <img width="320" src="https://i.imgur.com/B7uSZh4.png">
+</p>
 
 ```dart
 ListView.separated(
@@ -42,6 +58,20 @@ ListView.separated(
     separatorBuilder: (BuildContext context, int index) =>
         Divider(),
     itemCount: names.length),
+
+
+---
+
+ListView.separated(
+  padding: const EdgeInsets.all(8),
+  itemCount: 100,
+  itemBuilder: (BuildContext context, int index) {
+    return ListTile(title: Text("$index"));
+  },
+  separatorBuilder: (BuildContext context, int index) {
+    return index%2==0?Divider(color: Colors.blue,):Divider(color: Colors.red,);
+  },
+)
 ```
 
 ### Card
