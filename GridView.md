@@ -17,6 +17,8 @@ GridView({
 })
 ```
 
+***
+
 #### Ví dụ
 
 ```dart
@@ -41,7 +43,7 @@ GridView(
 </p>
 
 
-
+****
 ```dart
 GridView(
   padding: EdgeInsets.zero,
