@@ -3,7 +3,7 @@
 #### [Thiết lập môi trường](Cài-đặt-môi-trường)	 
 #### [Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
 
-##  UI
+## :heavy_check_mark: UI
 #### [Widgets](Widgets)	
 #### Standart-widgets
 * [Container](Container)
@@ -13,14 +13,14 @@
 * [Button](Button)
 * [Input Field](Input-Field)
 
-#### Layout-widgets
+#### :heavy_check_mark: Layout-widgets
 * [Container](Container)
 * [Scaffold, AppBar, BottomNavigationBar, FloatingActionButton, Drawer](Scaffold)	
 * [ListView](ListView)
 * [GridView](GridView)
 * [Stack](Stack)
 
-## :soon: State
+## :construction_worker: :construction: State
 * [WidgetTree](WidgetTree)
 * [BuildContext](BuildContext)	
 * [State](State)	
@@ -28,38 +28,38 @@
 * [StatefulWidget](StatefulWidget)
 * [So sánh & vận dụng](So-sánh)	
 
-## :soon: Animation
+## :construction_worker: :construction: Animation
 * [AnimatedContainer](AnimatedContainer)
 * [Opacity](Opacity)
 * [FadeInImage](FadeInImage)
 * [Transform](Transform)
 * [AnimatedBuilder](AnimatedBuilder)
 
-## Multimedia
+## :construction_worker: :construction: Multimedia
 * [Take photo](Take-photo)
 * [Record video](Record-video)
 * [Record sound](Record-sound)
 * [Select media from Gallery](Select-media-from-Gallery)
 * [Use media from Internet](Use-media-from-Internet)
 
-## Connect API
+## :construction_worker: :construction: Connect API
 * [Convert JSON](Convert-JSON)
 * [GET Method](Fetch-Data)
 * [POST, PUT, DELETE Method](Opacity)
 * [Upload File](Upload-File)
 
-## Packages & Dependencies
+## :construction_worker: :construction: Packages & Dependencies
 * [Create & Manage Package](Package)
 * [Library & version](Library-version)
 
-## Utilities
+## :construction_worker: :construction: Utilities
 * [Map & Location](Map-Location)
 * [Run background](Run-background)
 
 	
 ***
 
-## Option widgets
+## :construction_worker: :construction: Option widgets
 * [Center](Center)
 * [Align](Align)
 * [Padding](Padding)
