@@ -42,3 +42,35 @@ Column(
 )
 ```
 ![](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LqVNQWyi1US2l7fPXpG%2F-LrxUANMaK-KgZazVObY%2F-LrxUtN4HrQXDo6PBGeK%2Fqemu-system-x86_64_nuMAvjPoly.png?alt=media&token=e3a254f6-37c9-44e4-9d66-e3a1773cd578)
+
+
+```dart
+ListView(
+    children: <Widget>[
+      Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Text(
+          'Thứ năm',
+          style: TextStyle(fontSize: 20),
+        ),
+      ),
+      Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Text(
+          'Thứ sáu',
+          style: TextStyle(fontSize: 20),
+        ),
+      ),
+      Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Text(
+          'Thứ bảy',
+          style: TextStyle(fontSize: 20),
+        ),
+      )
+    ],
+  ),
+
+```
+
+![](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LqVNQWyi1US2l7fPXpG%2F-LrxUANMaK-KgZazVObY%2F-LrxUdH1z3dyeubbpf13%2Fqemu-system-x86_64_ciccY3J0S1.png?alt=media&token=2772d4a4-2803-411a-aa89-a9262c1614b5)
