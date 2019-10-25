@@ -9,7 +9,7 @@
 ## Khởi tạo và triển khai ứng dụng
 #### [Khởi tạo](Khởi-tạo)
 #### [Tạo máy ảo](Tạo-máy-ảo)
-#### [Debug](Debug)
+#### [Debug, Inspector](Debug)
 
 ## UI
 #### [Widgets](Widgets)	
