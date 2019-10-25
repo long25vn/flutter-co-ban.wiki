@@ -3,6 +3,9 @@
 
 ⚠️ Mặc dù vẫn có thể thêm, thay đổi các thuộc tính vào widget, nhưng Flutter không bao giờ chạy lại khi có những thay đổi đó.
 
+❓ Sự khác biệt giữa `Input Data` và `Internal Data` trong Widget?
+> `Input Data` nhận thay đổi thông qua `constructor`, nếu có dữ liệu thay đổi, nó thay đổi -> Widget được rebuild()
+Tất cả các widget (cả Stateful và Stateless) có thể nhận dữ liệu thông qua `constructor`. Nhưng chỉ StatefulWidget mới có các thuộc tính có thể thay đổi giá trị và re-run build().
 
 ## Chuyển từ Stateless sang Stateless
 
