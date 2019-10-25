@@ -7,8 +7,6 @@
 #### [Flutter & Dart](Flutter-and-Dart)
 
 ## Khởi tạo và triển khai ứng dụng
-#### [Khởi tạo](Khởi-tạo)
-#### [Tạo máy ảo](Tạo-máy-ảo)
 #### [Debug, Inspector](Debug)
 
 ## UI
