@@ -4,6 +4,8 @@
 > Mọi thứ trong ứng dụng Flutter đều là `Widget`, tất cả những thứ có thể thấy hoặc có thể tương tác - đều được gọi là `Widget`.
 Từ những `widget` đơn giản như `Text`, `Button`, hay đến những `widget` chứa toàn bộ chương trình như `MaterialApp()`, `Screen Layouts`.
 
+⚠️ Điều gì khiến 1 Object trong Dart trở thành một widget?
+> Object trong Dart chỉ có thể sử dụng như Widgets nếu được extends từ StatelessWidget hoặc StatefulWidget và có một `build()` method.
 
 Về cơ bản Widget có 4 loại:
 * Visual (animations, hero)
