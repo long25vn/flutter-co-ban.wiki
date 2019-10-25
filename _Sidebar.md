@@ -6,6 +6,13 @@
 ## :heavy_check_mark: Quan hệ giữa Flutter và Dart
 #### [Flutter & Dart](Flutter-and-Dart)
 
+## :heavy_check_mark: Khởi tạo và triển khai ứng dụng
+#### [Khởi tạo](Khởi-tạo)
+#### [Tạo máy ảo](Tạo-máy-ảo)
+#### [Debug](Debug)
+
+
+
 ## :heavy_check_mark: UI
 #### [Widgets](Widgets)	
 #### [Widget hữu hình và vô hình ](Widgets-visible-and-invisible)	
