@@ -1,24 +1,22 @@
-## :heavy_check_mark: Để bắt đầu
+## Để bắt đầu
 #### [Cài đặt](Cài-đặt)	 
 #### [Thiết lập môi trường](Cài-đặt-môi-trường)	 
 #### [Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
 
-## :heavy_check_mark: Quan hệ giữa Flutter và Dart
+## Quan hệ giữa Flutter và Dart
 #### [Flutter & Dart](Flutter-and-Dart)
 
-## :heavy_check_mark: Khởi tạo và triển khai ứng dụng
+## Khởi tạo và triển khai ứng dụng
 #### [Khởi tạo](Khởi-tạo)
 #### [Tạo máy ảo](Tạo-máy-ảo)
 #### [Debug](Debug)
 
-
-
-## :heavy_check_mark: UI
+## UI
 #### [Widgets](Widgets)	
 #### [Widget hữu hình và vô hình ](Widgets-visible-and-invisible)	
 
 
-#### :heavy_check_mark: Standart-widgets
+#### Standart-widgets
 * [Container](Container)
 * [Text](Text)	
 * [Icon](Icon)
@@ -26,7 +24,7 @@
 * [Button](Button)
 * [Input Field](Input-Field)
 
-#### :heavy_check_mark: Layout-widgets
+#### Layout-widgets
 * [Container](Container)
 * [Scaffold, AppBar, BottomNavigationBar, FloatingActionButton, Drawer](Scaffold)	
 * [ListView](ListView)
