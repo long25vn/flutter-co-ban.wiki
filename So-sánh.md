@@ -10,7 +10,7 @@ Tất cả các widget (cả Stateful và Stateless) có thể nhận dữ liệ
 ❓ Tại sao cần gọi hàm `setState(() {})` trong Stateful Widget mà không `set` thẳng `value`
 > Nếu không có `setState(() {})`,  Widget vẫn thay đổi giá trị thuộc tính nhưng nó sẽ không re-run `build() method`, vì vậy, việc thay đổi đó ko phản ánh lên màn hình. `setState` là một `trigger` thông báo cho Flutter re-run build() method.
 
-## Chuyển từ Stateless sang Stateless
+## Chuyển từ Stateless sang Stateful
 
 ```dart
 class MyApp extends StatelessWidget {
