@@ -26,7 +26,7 @@
 * [GridView](GridView)
 * [Stack](Stack)
 
-## :construction_worker: :construction: State
+## State
 * [WidgetTree](WidgetTree)
 * [BuildContext](BuildContext)	
 * [State](State)	
