@@ -15,7 +15,7 @@ Khi gọi hàm `setState(() {})` trong `Stateful Widget`, Flutter thực hiện 
 
 
 <p align="center">
-  <img width="320" src="https://i.imgur.com/yuTmfvN.png">
+  <img width="320" src="https://i.imgur.com/2WX4Skv.png">
 </p>
 
 
