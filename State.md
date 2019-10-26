@@ -11,7 +11,13 @@ Khi gọi hàm `setState(() {})` trong `Stateful Widget`, Flutter thực hiện 
 ### Ví dụ mặc định của Flutter
 > Ấn nút `Increment` -> gọi hàm `_incrementCounter()` -> `setState()` -> biến `_counter` và giao diện thay đổi,
 ### Nếu không `setState`
-> Ấn nút `Increment` -> gọi hàm `_incrementCounter()` -> `setState()` -> biến `_counter` thay đổi, giao diện thì KHÔNG.
+> Ấn nút `Increment` -> gọi hàm `_incrementCounter()` -> biến `_counter` thay đổi, giao diện thì KHÔNG.
+
+
+<p align="center">
+  <img width="320" src="https://i.imgur.com/yuTmfvN.png">
+</p>
+
 
 ```dart
 
