@@ -1,15 +1,15 @@
-## Để bắt đầu
+### Để bắt đầu
 #### [Cài đặt](Cài-đặt)	 
 #### [Thiết lập môi trường](Cài-đặt-môi-trường)	 
 #### [Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
 
-## Quan hệ giữa Flutter và Dart
+### Quan hệ giữa Flutter và Dart
 #### [Flutter & Dart](Flutter-and-Dart)
 
-## Khởi tạo và triển khai ứng dụng
+### Khởi tạo và triển khai ứng dụng
 #### [Debug, Inspector](Debug)
 
-## UI
+### UI
 #### [Widgets](Widgets)	
 #### [Widget hữu hình và vô hình ](Widgets-visible-and-invisible)	
 
@@ -29,7 +29,7 @@
 * [GridView](GridView)
 * [Stack](Stack)
 
-## State
+### State
 * [WidgetTree](WidgetTree)
 * [BuildContext](BuildContext)	
 * [State](State)	
@@ -37,38 +37,38 @@
 * [StatefulWidget](StatefulWidget)
 * [So sánh & vận dụng](So-sánh)	
 
-## :construction_worker: :construction: Animation
+### :construction_worker: :construction: Animation
 * [AnimatedContainer](AnimatedContainer)
 * [Opacity](Opacity)
 * [FadeInImage](FadeInImage)
 * [Transform](Transform)
 * [AnimatedBuilder](AnimatedBuilder)
 
-## :construction_worker: :construction: Multimedia
+### :construction_worker: :construction: Multimedia
 * [Take photo](Take-photo)
 * [Record video](Record-video)
 * [Record sound](Record-sound)
 * [Select media from Gallery](Select-media-from-Gallery)
 * [Use media from Internet](Use-media-from-Internet)
 
-## :construction_worker: :construction: Connect API
+### :construction_worker: :construction: Connect API
 * [Convert JSON](Convert-JSON)
 * [GET Method](Fetch-Data)
 * [POST, PUT, DELETE Method](Opacity)
 * [Upload File](Upload-File)
 
-## :construction_worker: :construction: Packages & Dependencies
+### :construction_worker: :construction: Packages & Dependencies
 * [Create & Manage Package](Package)
 * [Library & version](Library-version)
 
-## :construction_worker: :construction: Utilities
+### :construction_worker: :construction: Utilities
 * [Map & Location](Map-Location)
 * [Run background](Run-background)
 
 	
 ***
 
-## :construction_worker: :construction: Option widgets
+### :construction_worker: :construction: Option widgets
 * [Center](Center)
 * [Align](Align)
 * [Padding](Padding)
