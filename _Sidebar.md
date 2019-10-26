@@ -1,17 +1,20 @@
 ### Để bắt đầu
-#### [Cài đặt](Cài-đặt)	 
-#### [Thiết lập môi trường](Cài-đặt-môi-trường)	 
-#### [Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
+[Cài đặt](Cài-đặt)	 
+
+[Thiết lập môi trường](Cài-đặt-môi-trường)	 
+
+[Ngôn ngữ Dart](Ngôn-ngữ-Dart)		
 
 ### Quan hệ giữa Flutter và Dart
-#### [Flutter & Dart](Flutter-and-Dart)
+[Flutter & Dart](Flutter-and-Dart)
 
 ### Khởi tạo và triển khai ứng dụng
-#### [Debug, Inspector](Debug)
+[Debug, Inspector](Debug)
 
 ### UI
-#### [Widgets](Widgets)	
-#### [Widget hữu hình và vô hình ](Widgets-visible-and-invisible)	
+[Widgets](Widgets)	
+
+[Widget hữu hình và vô hình ](Widgets-visible-and-invisible)	
 
 
 #### Standart-widgets
