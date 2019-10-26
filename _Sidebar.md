@@ -33,9 +33,7 @@
 * [WidgetTree](WidgetTree)
 * [BuildContext](BuildContext)	
 * [State](State)	
-* [StatelessWidget](StatelessWidget)	
-* [StatefulWidget](StatefulWidget)
-* [So sánh & vận dụng](So-sánh)	
+* [StatelessWidget, StatefulWidget và vận dụng](So-sánh)	
 
 ### :construction_worker: :construction: Animation
 * [AnimatedContainer](AnimatedContainer)
