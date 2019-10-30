@@ -1,4 +1,9 @@
-#### Các Thuộc tính của GridView:
+### 🎯 [LÝ THUYẾT]
+> `GridView` cơ bản là một `CustomScrollView` với một `SliverGrid ` duy nhất trong thuộc tính `CustomScrollView.slivers`.
+
+`GridView.builder` tương tự với `ListView.builder`, chỉ gọi những widget children hiển thị trên màn hình. `itemCount` là giá trị khác null, cải thiện khả năng ước tính phạm vi cuộn tối đa. (thanh cuộn)
+
+### 🎲  [CÁC THUỘC TÍNH]
  
 ```dart
 GridView({
@@ -19,7 +24,7 @@ GridView({
 
 ***
 
-#### Ví dụ
+### :shipit: [VÍ DỤ]
 
 ```dart
 GridView(
