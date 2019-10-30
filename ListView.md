@@ -86,3 +86,36 @@ ListView.builder(
     return Card(margin: EdgeInsets.fromLTRB(8, 4, 8, 4),child: ListTile(title: Text(name)));
   })
 ```
+
+------
+
+
+:dart: [LÝ THUYẾT]
+
+> `ListView` tương tự như `Column` và `Row`, nó hiển thị các `widget` trải theo một dòng (ngang hoặc dọc).
+NHƯNG, nó có thể "cuộn" được. Rất hữu ích khi có số lượng `children` không xác định, có thể có nhiều phần tử hoặc không có phần tử nào.
+```dart
+ListView(
+  padding: const EdgeInsets.all(8),
+  children: <Widget>[
+    Container(
+      height: 50,
+      color: Colors.amber[600],
+      child: const Center(child: Text('Entry A')),
+    ),
+    Container(
+      height: 50,
+      color: Colors.amber[500],
+      child: const Center(child: Text('Entry B')),
+    ),
+    Container(
+      height: 50,
+      color: Colors.amber[100],
+      child: const Center(child: Text('Entry C')),
+    ),
+  ],
+)
+```
+
+List
+
