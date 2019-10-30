@@ -117,5 +117,18 @@ ListView(
 )
 ```
 
-List
+Ngoài hàm `ListView` mặc định còn có `ListView.builder`, `ListView.separated` và `ListView.custom`.
+* `ListView` mặc định: Flutter sẽ build tất cả các Widget children và sau đó `render`.
+* `ListView.builder`: thực hiện một hàm `callback` bên trong thuộc tính `itemBuilder`, và hàm `callback` đó trả về Widget.
+Phương thức build này khiến chương trình trở nên tối ưu hơn trong trường hợp danh sách có số lượng phần tử lớn, hoặc vô hạn, Flutter sẽ chỉ `render` các phẩn tử sẽ hiển thị trên màn hình trước, kéo đến đâu, `render` đến đó. Trường hợp này phổ biến ở các ứng dụng mạng xã hội như Facebook, Twitter, Instagram, không thể render toàn bộ ngay khi vào trang.
+
+* `ListView.separated`: tương tự `ListView.builder` nhưng cần 2 phương thức build, 1 để tạo danh sách phần tử, 1 để tạo phần phân cách giữa các phần tử đó.
+
+* `ListView.custom`: Cung cấp khả năng tùy biến nhiều hơn, vì vậy cũng khó sử dụng hơn. Sử dụng trong trường hợp danh sách của bạn có những phần tử khác biệt với những phần tử còn lại (ví dụ, trong một danh sách Container đỏ, cần một Container vàng xem giữa).
+
+
+
+
+
+
 
