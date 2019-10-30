@@ -1,7 +1,43 @@
 [![](https://i.imgur.com/arbYb9a.png)](https://www.youtube.com/watch?v=KJpkjHGiI5A)
 
+### :dart: [LÝ THUYẾT]
 
-### Simple
+> `ListView` tương tự như `Column` và `Row`, nó hiển thị các `widget` trải theo một dòng (ngang hoặc dọc).
+NHƯNG, nó có thể "cuộn" được. Rất hữu ích khi có số lượng `children` không xác định, có thể có nhiều phần tử hoặc không có phần tử nào.
+```dart
+ListView(
+  padding: const EdgeInsets.all(8),
+  children: <Widget>[
+    Container(
+      height: 50,
+      color: Colors.amber[600],
+      child: const Center(child: Text('Entry A')),
+    ),
+    Container(
+      height: 50,
+      color: Colors.amber[500],
+      child: const Center(child: Text('Entry B')),
+    ),
+    Container(
+      height: 50,
+      color: Colors.amber[100],
+      child: const Center(child: Text('Entry C')),
+    ),
+  ],
+)
+```
+
+Ngoài hàm `ListView` mặc định còn có `ListView.builder`, `ListView.separated` và `ListView.custom`.
+* `ListView` mặc định: Flutter sẽ build tất cả các Widget children và sau đó `render`.
+* `ListView.builder`: thực hiện một hàm `callback` bên trong thuộc tính `itemBuilder`, và hàm `callback` đó trả về Widget.
+Phương thức build này khiến chương trình trở nên tối ưu hơn trong trường hợp danh sách có số lượng phần tử lớn, hoặc vô hạn, Flutter sẽ chỉ `render` các phẩn tử sẽ hiển thị trên màn hình trước, kéo đến đâu, `render` đến đó. Trường hợp này phổ biến ở các ứng dụng mạng xã hội như Facebook, Twitter, Instagram, không thể render toàn bộ ngay khi vào trang.
+* `ListView.separated`: tương tự `ListView.builder` nhưng cần 2 phương thức build, 1 để tạo danh sách phần tử, 1 để tạo phần phân cách giữa các phần tử đó.
+* `ListView.custom`: Cung cấp khả năng tùy biến nhiều hơn, vì vậy cũng khó sử dụng hơn. Sử dụng trong trường hợp danh sách của bạn có những phần tử khác biệt với những phần tử còn lại (ví dụ, trong một danh sách Container đỏ, cần một Container vàng xem giữa).
+
+
+
+
+### :shipit: [Ví dụ]
 
 <p align="center">
   <img width="320" src="https://i.imgur.com/90iV7zG.jpg">
@@ -90,41 +126,6 @@ ListView.builder(
 ------
 
 
-:dart: [LÝ THUYẾT]
-
-> `ListView` tương tự như `Column` và `Row`, nó hiển thị các `widget` trải theo một dòng (ngang hoặc dọc).
-NHƯNG, nó có thể "cuộn" được. Rất hữu ích khi có số lượng `children` không xác định, có thể có nhiều phần tử hoặc không có phần tử nào.
-```dart
-ListView(
-  padding: const EdgeInsets.all(8),
-  children: <Widget>[
-    Container(
-      height: 50,
-      color: Colors.amber[600],
-      child: const Center(child: Text('Entry A')),
-    ),
-    Container(
-      height: 50,
-      color: Colors.amber[500],
-      child: const Center(child: Text('Entry B')),
-    ),
-    Container(
-      height: 50,
-      color: Colors.amber[100],
-      child: const Center(child: Text('Entry C')),
-    ),
-  ],
-)
-```
-
-Ngoài hàm `ListView` mặc định còn có `ListView.builder`, `ListView.separated` và `ListView.custom`.
-* `ListView` mặc định: Flutter sẽ build tất cả các Widget children và sau đó `render`.
-* `ListView.builder`: thực hiện một hàm `callback` bên trong thuộc tính `itemBuilder`, và hàm `callback` đó trả về Widget.
-Phương thức build này khiến chương trình trở nên tối ưu hơn trong trường hợp danh sách có số lượng phần tử lớn, hoặc vô hạn, Flutter sẽ chỉ `render` các phẩn tử sẽ hiển thị trên màn hình trước, kéo đến đâu, `render` đến đó. Trường hợp này phổ biến ở các ứng dụng mạng xã hội như Facebook, Twitter, Instagram, không thể render toàn bộ ngay khi vào trang.
-
-* `ListView.separated`: tương tự `ListView.builder` nhưng cần 2 phương thức build, 1 để tạo danh sách phần tử, 1 để tạo phần phân cách giữa các phần tử đó.
-
-* `ListView.custom`: Cung cấp khả năng tùy biến nhiều hơn, vì vậy cũng khó sử dụng hơn. Sử dụng trong trường hợp danh sách của bạn có những phần tử khác biệt với những phần tử còn lại (ví dụ, trong một danh sách Container đỏ, cần một Container vàng xem giữa).
 
 
 
