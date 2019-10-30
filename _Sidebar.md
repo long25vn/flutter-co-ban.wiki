@@ -30,6 +30,7 @@
 * [Scaffold, AppBar, BottomNavigationBar, FloatingActionButton, Drawer](Scaffold)	
 * [ListView](ListView)
 * [GridView](GridView)
+* [PageView](PageView)
 * [ScrollView ](ScrollView )
 * [Stack](Stack)
 
