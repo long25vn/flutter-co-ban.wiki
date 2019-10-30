@@ -35,9 +35,9 @@ Phương thức build này khiến chương trình trở nên tối ưu hơn tro
 * `ListView.custom`: Cung cấp khả năng tùy biến nhiều hơn, vì vậy cũng khó sử dụng hơn. Sử dụng trong trường hợp danh sách của bạn có những phần tử khác biệt với những phần tử còn lại (ví dụ, trong một danh sách Container đỏ, cần một Container vàng xem giữa).
 
 
+-----
 
-
-### :shipit: [Ví dụ]
+### :shipit: [VÍ DỤ]
 
 <p align="center">
   <img width="320" src="https://i.imgur.com/90iV7zG.jpg">
