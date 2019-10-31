@@ -52,7 +52,7 @@
 * [Nguyên tắc](Nguyên-tắc)
 * [Khai báo Route](Khai-báo-Route)
 * [Routing on the Fly](Routing-on-the-Fly)
-* [Truyền dữ liệu giữa các màn hình](Pass-data)
+* [Thao tác dữ liệu giữa các màn hình](Thao-tác-dữ-liệu-giữa-các-màn-hình)
 * [Routing Animations](Animations)
 
 ### :construction_worker: :construction: Multimedia
