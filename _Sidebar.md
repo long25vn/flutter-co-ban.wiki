@@ -47,11 +47,6 @@
 * [Transform](Transform)
 * [AnimatedBuilder](AnimatedBuilder)
 
-Điều hướng màn hình, truyền dữ liệu, notification 
-	Navigator, làm việc với nhiều màn hình
-	Notification local
-	Làm ứng dụng To do List
-
 ### 👷  🚧 Navigation & Routing
 * [Navigation trong Flutter](Navigation)
 * [Định nghĩa Route](Declarative)
