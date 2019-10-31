@@ -4,7 +4,19 @@
 
 > `Navigator` là một widget, quản lý các route, giúp thao tác chuyển giữa các màn hình.
 
+
+### 📌 [LƯU Ý]
+
+* `Navigator.push()` chuyển màn hiệu ứng phủ lên màn hình
+
+Màn 1 => push => màn 2
+
+![](https://i.imgur.com/h08pFSS.png)
+
+
 ### 📝 [VÍ DỤ]
+
+![](https://i.imgur.com/VqFtDtW.png)
 
 ```dart
 import 'package:flutter/material.dart';
