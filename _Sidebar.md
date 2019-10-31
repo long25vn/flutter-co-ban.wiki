@@ -47,7 +47,7 @@
 * [Transform](Transform)
 * [AnimatedBuilder](AnimatedBuilder)
 
-### 👷  🚧 Navigation & Routing
+### Navigation & Routing
 * [Navigation trong Flutter](Navigation)
 * [Định nghĩa Route](Declarative)
 * [Truyền dữ liệu giữa các màn hình](Pass-data)
