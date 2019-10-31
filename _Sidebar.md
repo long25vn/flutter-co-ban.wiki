@@ -40,7 +40,7 @@
 * [State](State)	
 * [StatelessWidget, StatefulWidget và vận dụng](So-sánh)	
 
-### :construction_worker: :construction: Animation
+### Animation
 * [AnimatedContainer](AnimatedContainer)
 * [Opacity](Opacity)
 * [FadeInImage](FadeInImage)
