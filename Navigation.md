@@ -5,9 +5,7 @@
 > `Navigator` là một widget, quản lý các route, giúp thao tác chuyển giữa các màn hình.
 
 
-### 📌 [LƯU Ý]
-
-* `Navigator.push()` chuyển màn hiệu ứng phủ lên màn hình
+### 📌 [LƯU Ý] `Navigator.push()` và `Navigator.pop()`
 
 Màn 1 => push => màn 2 : Màn 2 sẽ có hiệu ứng phủ lên màn 1 ( page moving into view)
 
