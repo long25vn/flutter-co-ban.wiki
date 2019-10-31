@@ -20,11 +20,11 @@ class FirstRoute extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('First Route'),
+        title: Text('Màn số 1'),
       ),
       body: Center(
         child: RaisedButton(
-          child: Text('Open route'),
+          child: Text('Chuyển sang màn 2'),
           onPressed: () {
             Navigator.push(
               context,
@@ -42,17 +42,19 @@ class SecondRoute extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Second Route"),
+        title: Text("Màn số 2"),
       ),
       body: Center(
         child: RaisedButton(
           onPressed: () {
             Navigator.pop(context);
           },
-          child: Text('Go back!'),
+          child: Text('Quay về màn một'),
         ),
       ),
     );
   }
 }
 ```
+
+![](https://i.imgur.com/TYS04g0.gif)
