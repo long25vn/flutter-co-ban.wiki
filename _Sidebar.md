@@ -49,7 +49,7 @@
 
 ### Navigation & Routing
 * [Navigation trong Flutter](Navigation)
-* [Định nghĩa Route](Declarative)
+* [Định nghĩa Route](Định nghĩa Route)
 * [Truyền dữ liệu giữa các màn hình](Pass-data)
 * [Routing Animations](Animations)
 
