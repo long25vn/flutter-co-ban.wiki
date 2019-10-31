@@ -51,6 +51,7 @@
 * [Navigation trong Flutter](Navigation)
 * [Nguyên tắc](Nguyên-tắc)
 * [Khai báo Route](Khai-báo-Route)
+* [Routing on the Fly](Routing-on-the-Fly)
 * [Truyền dữ liệu giữa các màn hình](Pass-data)
 * [Routing Animations](Animations)
 
