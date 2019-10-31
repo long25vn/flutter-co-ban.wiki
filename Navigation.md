@@ -7,8 +7,6 @@
 
 ### 📝 [VÍ DỤ]
 
-![](https://i.imgur.com/VqFtDtW.png)
-
 ```dart
 import 'package:flutter/material.dart';
 
