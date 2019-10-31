@@ -17,8 +17,3 @@ Màn 2 => pop => màn 1 : Màn 2 sẽ có hiệu ứng trượt khỏi màn hìn
 * Nếu trường hợp trở lại màn một ngay lập tức được diễn ra, thì bản chất khi ấy, màn 1 đã xếp chồng lên màn 1,2,3 trước đó ( 1 < 2 < 3 < 1)
 
 ![](https://i.imgur.com/h08pFSS.png)
-
-
-```dart
-var value = await Navigator.pushNamed(context, "/detail-page");
-```
