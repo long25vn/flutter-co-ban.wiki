@@ -38,8 +38,8 @@ void main() {
 }
 ```
 
-Khai báo và định nghĩa route thông qua việc bổ sung 2 phương thức trong `MaterialApp`: 
+Khai báo và định nghĩa route thông qua việc bổ sung 2 thuộc tính trong `MaterialApp`: 
 * `initialRoute`  - route đầu tiên hiển thị trên màn hình khi khởi tạo ứng dụng.
 * `routes` - tên các route và widget được xây dựng khi điều hướng tới route.
-
+⚠️ Khi sử dụnk `initialRoute`, không sử dụng thuộc tính `home`.
 
