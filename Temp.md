@@ -41,6 +41,19 @@ Trong ví dụ trên, `Column` là cha của 2 widget `Text` nhưng lại là co
 
 ***
 
+# Khái niệm `state` và `data`
+Thường dễ nhầm lẫn (và thường được hiểu là dữ liệu bên trong widget)
+
+📌 `Data` trong Flutter Widget là immutable - bất biến.
+> Widget có thể lưu trữ `data` và `data` đó không đổi.
+
+📍 Stateful Widget có chứa `mutable data` ?
+> Stateful Widget được liên kết với một `State Object` , Object này mới là nơi chứa dữ liệu `mutable data` , bản thân Widget không chứa `mutable data`.
+
+
+
+
+
 # Stateless Widget
 
 
