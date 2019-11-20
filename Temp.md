@@ -59,5 +59,5 @@ Thường dễ nhầm lẫn (và thường được hiểu là dữ liệu bên 
 
 
 
-
+In Flutter, you’ll create many instances of the same widgets. Many built-in widgets have both regular constructors and const constructors. Immutable instances of widgets are more performant, so you should always use const when you can. Flutter makes this easy on you by letting you omit the new and const key words altogether. The framework will infer which one to use, and always use const when it can.
 
